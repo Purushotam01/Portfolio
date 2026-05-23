@@ -1,0 +1,19 @@
+name: purushotam_portfolio
+description: Flutter portfolio
+publish_to: "none"
+
+environment:
+  sdk: ">=2.18.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  url_launcher: ^6.1.7
+  google_fonts: ^6.1.0
+
+flutter:
+  uses-material-design: true
+   
+  assets:
+    - assets/purushotam.png
